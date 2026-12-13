@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "moodle",
+  "displayName": "Moodle Academic Suite",
+  "version": "1.0.0",
+  "description": "Conecta Antigravity con Moodle para consultar asignaciones, validar y subir tareas, exportar calendarios .ics, simular calificaciones, descargar apuntes y monitorear vencimientos.",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/pirsonxyz/moodle",
+  "suggestedPrompts": [
+    "Muéstrame mis tareas pendientes y vencimientos urgentes de Moodle para los próximos 14 días",
+    "Exporta mi calendario de entregas y cuestionarios de Moodle a un archivo .ics con recordatorios",
+    "Revisa los requisitos de mi próxima tarea y valida mis archivos antes de subirla a Moodle"
+  ],
+  "author": {
+    "name": "Pirson Bethancourt"
+  },
+  "license": "MIT",
+  "keywords": [
+    "moodle",
+    "education",
+    "assignments",
+    "calendar",
+    "ics",
+    "academic"
+  ]
+}
